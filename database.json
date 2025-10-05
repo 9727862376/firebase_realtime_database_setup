@@ -1,0 +1,22 @@
+{
+  "users": {
+    "1": {
+      "name": "Chintan"
+    },
+    "2": {
+      "name": "Friend"
+    }
+  },
+  "messages": {
+    "1": {
+      "sender": "Chintan",
+      "text": "Hello!",
+      "timestamp": 1735949812345
+    },
+    "2": {
+      "sender": "Friend",
+      "text": "Hey!",
+      "timestamp": 1735949825678
+    }
+  }
+}
